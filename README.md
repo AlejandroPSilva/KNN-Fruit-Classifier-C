@@ -1,6 +1,4 @@
-# KNN-Fruit-Classifier-C
-
- # 🍎 KNN Fruit Classifier in C
+ # KNN Fruit Classifier in C
 
   Este projeto é uma implementação simplificada do algoritmo **K-Nearest Neighbors (KNN)** desenvolvida em linguagem C. O objetivo é classificar frutas com base em características físicas, simulando o funcionamento básico de um modelo
   de Machine Learning.
